@@ -1,0 +1,59 @@
+{
+	"camp" : {
+		"amplada" : 700,
+		"alçada"  : 1000,
+		"coeficient_fregament" : 27
+	},
+ 	"zoom"        : [1710,1112], 
+ 	"radi_centre" : 65,
+ 	"area_gran"   : {
+		"amplada" : 350, 
+		"alçada"  : 200
+	},
+ 	"area_petita" : {
+		"amplada" : 175,
+		"alçada"  : 100
+	},
+ 	"porteria"    : {
+		"amplada" : 140,
+		"alçada"  : 50
+	},
+ 	"equips" : {
+		"colors"       : ["red","orange"],
+		"num_jugadors" : 6,
+		"radi_jugador" : 25
+	},
+ 	"radi_pilota"  : 10,
+	"porter_mòbil" : true,
+	"nivell_de_dificultat" : 1,
+	
+	"#############DEFAULT_SETTINGS#############" : null,
+
+	"camp_default" : {
+		"amplada" : 700,
+		"alçada"  : 1000,
+		"coeficient_fregament_default" : 27
+	},
+ 	"zoom_default" : [1710,1112],
+	"radi_default" : 65,
+ 	"area_default" : {
+		"amplada"  : 350, 
+		"alçada"   : 200
+	},
+ 	"area_petita_default" : {
+		"amplada"  : 175,
+		"alçada"   : 100
+	},
+ 	"porteria_default" : {
+		"amplada"  : 140,
+		"alçada"   : 50
+	},
+ 	"equips_default" : {
+		"colors"       : ["red","orange"],
+		"num_jugadors" : 6,
+		"radi_jugador" : 25
+	},
+ 	"radi_pilota_default"  : 10,
+	"porter_mòbil_default" : true,
+	"nivell_de_dificultat_default" : 8
+}
